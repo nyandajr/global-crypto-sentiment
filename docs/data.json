@@ -1,25 +1,21 @@
 {
   "latest": {
-    "timestamp": "2026-12-02T11:07:04.458295+00:00",
-    "sentiment_index": -4.04,
-    "momentum_component": -31.54,
+    "timestamp": "2026-12-02T11:14:03.266523+00:00",
+    "sentiment_index": -3.72,
+    "momentum_component": -31.13,
     "community_component": 38.51,
-    "news_component": 0.9,
-    "btc_price": 59742,
-    "btc_change_24h": -2.62,
-    "eth_price": 1669.43,
-    "eth_change_24h": -2.56,
+    "news_component": 1.44,
+    "btc_price": 59700,
+    "btc_change_24h": -2.59,
+    "eth_price": 1669.26,
+    "eth_change_24h": -2.48,
     "top_gainer": "TRX",
-    "top_gainer_pct": 0.73,
-    "top_loser": "ZEC",
-    "top_loser_pct": -5.41
+    "top_gainer_pct": 0.8,
+    "top_loser": "HYPE",
+    "top_loser_pct": -5.55
   },
-  "generated_at": "2026-12-02T11:07:04.458295+00:00",
+  "generated_at": "2026-12-02T11:14:03.266523+00:00",
   "recent": [
-    {
-      "t": "2026-12-01T08:35:04.594074+00:00",
-      "v": 25.26
-    },
     {
       "t": "2026-12-01T08:42:02.861217+00:00",
       "v": 26.22
@@ -975,6 +971,10 @@
     {
       "t": "2026-12-02T11:07:04.458295+00:00",
       "v": -4.04
+    },
+    {
+      "t": "2026-12-02T11:14:03.266523+00:00",
+      "v": -3.72
     }
   ]
 }
