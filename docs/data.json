@@ -1,25 +1,21 @@
 {
   "latest": {
-    "timestamp": "2026-12-10T18:14:03.607277+00:00",
-    "sentiment_index": -18.16,
-    "momentum_component": -66.42,
+    "timestamp": "2026-12-10T18:21:03.177962+00:00",
+    "sentiment_index": -17.52,
+    "momentum_component": -65.13,
     "community_component": 53.47,
     "news_component": -4.97,
-    "btc_price": 47565,
-    "btc_change_24h": -6.45,
-    "eth_price": 1469.51,
-    "eth_change_24h": -2.73,
+    "btc_price": 47598,
+    "btc_change_24h": -6.33,
+    "eth_price": 1470.11,
+    "eth_change_24h": -2.67,
     "top_gainer": "LEO",
     "top_gainer_pct": 0.82,
     "top_loser": "BTC",
-    "top_loser_pct": -6.45
+    "top_loser_pct": -6.33
   },
-  "generated_at": "2026-12-10T18:14:03.607277+00:00",
+  "generated_at": "2026-12-10T18:21:03.177962+00:00",
   "recent": [
-    {
-      "t": "2026-12-09T15:42:03.018654+00:00",
-      "v": 62.73
-    },
     {
       "t": "2026-12-09T15:49:03.619028+00:00",
       "v": 62.73
@@ -975,6 +971,10 @@
     {
       "t": "2026-12-10T18:14:03.607277+00:00",
       "v": -18.16
+    },
+    {
+      "t": "2026-12-10T18:21:03.177962+00:00",
+      "v": -17.52
     }
   ]
 }
